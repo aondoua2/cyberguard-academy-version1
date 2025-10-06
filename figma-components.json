@@ -1,0 +1,532 @@
+{
+  "components": {
+    "header": {
+      "name": "Header",
+      "description": "Main navigation header with logo and menu",
+      "dimensions": {
+        "width": "100%",
+        "height": "80px"
+      },
+      "background": "rgba(0, 0, 0, 0.2) with backdrop blur",
+      "border": "1px solid rgba(6, 182, 212, 0.2)",
+      "elements": {
+        "logo": {
+          "type": "group",
+          "width": "60px",
+          "height": "60px",
+          "elements": {
+            "icon": {
+              "type": "rectangle",
+              "width": "48px",
+              "height": "48px",
+              "background": "linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)",
+              "borderRadius": "12px",
+              "content": "🛡️",
+              "fontSize": "24px",
+              "color": "#ffffff"
+            },
+            "statusDot": {
+              "type": "ellipse",
+              "width": "12px",
+              "height": "12px",
+              "background": "#22c55e",
+              "position": "absolute",
+              "top": "-4px",
+              "right": "-4px"
+            }
+          }
+        },
+        "brandText": {
+          "type": "text",
+          "content": "CyberShield",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "color": "linear-gradient(135deg, #22d3ee 0%, #3b82f6 100%)",
+          "tagline": {
+            "content": "Learn. Protect. Defend.",
+            "fontSize": "12px",
+            "color": "#22d3ee"
+          }
+        },
+        "navigation": {
+          "type": "group",
+          "items": [
+            { "text": "Features", "color": "#d1d5db", "hover": "#22d3ee" },
+            { "text": "Challenges", "color": "#d1d5db", "hover": "#22d3ee" },
+            { "text": "Education", "color": "#d1d5db", "hover": "#22d3ee" },
+            { "text": "Impact", "color": "#d1d5db", "hover": "#22d3ee" }
+          ]
+        },
+        "ctaButtons": {
+          "signIn": {
+            "type": "button",
+            "background": "transparent",
+            "border": "1px solid #22d3ee",
+            "color": "#22d3ee",
+            "padding": "12px 24px",
+            "borderRadius": "8px"
+          },
+          "getStarted": {
+            "type": "button",
+            "background": "linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+          }
+        }
+      }
+    },
+    "hero": {
+      "name": "Hero Section",
+      "description": "Main hero section with animated background and CTA",
+      "dimensions": {
+        "width": "100%",
+        "height": "100vh"
+      },
+      "background": "linear-gradient(135deg, #0b1220 0%, #0a0f1b 50%, #070b14 100%)",
+      "elements": {
+        "animatedBackground": {
+          "type": "group",
+          "elements": [
+            {
+              "type": "ellipse",
+              "width": "288px",
+              "height": "288px",
+              "background": "rgba(6, 182, 212, 0.1)",
+              "position": "absolute",
+              "top": "80px",
+              "left": "40px",
+              "blur": "48px",
+              "animation": "pulse"
+            },
+            {
+              "type": "ellipse",
+              "width": "384px",
+              "height": "384px",
+              "background": "rgba(147, 51, 234, 0.1)",
+              "position": "absolute",
+              "bottom": "80px",
+              "right": "40px",
+              "blur": "48px",
+              "animation": "pulse delay-1000"
+            }
+          ]
+        },
+        "badge": {
+          "type": "group",
+          "background": "rgba(6, 182, 212, 0.1)",
+          "border": "1px solid rgba(6, 182, 212, 0.2)",
+          "borderRadius": "24px",
+          "padding": "8px 16px",
+          "elements": {
+            "statusDot": {
+              "type": "ellipse",
+              "width": "8px",
+              "height": "8px",
+              "background": "#22c55e",
+              "animation": "pulse"
+            },
+            "text": {
+              "content": "Interactive Cybersecurity Education",
+              "fontSize": "14px",
+              "color": "#22d3ee",
+              "fontWeight": "500"
+            }
+          }
+        },
+        "mainTitle": {
+          "type": "text",
+          "content": "Master Cybersecurity\nThrough Interactive Games",
+          "fontSize": "72px",
+          "fontWeight": "700",
+          "lineHeight": "1.1",
+          "color": "linear-gradient(135deg, #22d3ee 0%, #3b82f6 100%)",
+          "textAlign": "center"
+        },
+        "subtitle": {
+          "type": "text",
+          "content": "Cybersecurity threats continue to rise at a rapid pace, yet many individuals and small businesses remain unaware of even the most common attacks, including Phishing Attacks. Transform essential lessons into engaging challenges, scenarios, and rewards.",
+          "fontSize": "24px",
+          "color": "#d1d5db",
+          "lineHeight": "1.6",
+          "textAlign": "center",
+          "maxWidth": "800px"
+        },
+        "ctaButtons": {
+          "primary": {
+            "type": "button",
+            "background": "linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)",
+            "color": "#ffffff",
+            "padding": "20px 40px",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "borderRadius": "12px",
+            "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+            "hover": {
+              "transform": "scale(1.05)",
+              "boxShadow": "0 0 40px rgba(6, 182, 212, 0.4)"
+            }
+          },
+          "secondary": {
+            "type": "button",
+            "background": "transparent",
+            "border": "2px solid #22d3ee",
+            "color": "#22d3ee",
+            "padding": "20px 40px",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "borderRadius": "12px"
+          }
+        },
+        "stats": {
+          "type": "group",
+          "layout": "horizontal",
+          "gap": "32px",
+          "elements": [
+            {
+              "value": "10K+",
+              "label": "Students Protected",
+              "color": "#22d3ee"
+            },
+            {
+              "value": "95%",
+              "label": "Success Rate",
+              "color": "#22c55e"
+            },
+            {
+              "value": "$2.5T",
+              "label": "Cybercrime Costs Prevented",
+              "color": "#a855f7"
+            }
+          ]
+        }
+      }
+    },
+    "featureCard": {
+      "name": "Feature Card",
+      "description": "Individual feature card with icon and description",
+      "dimensions": {
+        "width": "350px",
+        "height": "200px"
+      },
+      "background": "rgba(30, 41, 59, 0.5)",
+      "border": "1px solid rgba(71, 85, 105, 0.3)",
+      "borderRadius": "16px",
+      "padding": "32px",
+      "hover": {
+        "background": "rgba(6, 182, 212, 0.1)",
+        "border": "2px solid rgba(6, 182, 212, 0.5)",
+        "boxShadow": "0 0 40px rgba(6, 182, 212, 0.2)"
+      },
+      "elements": {
+        "icon": {
+          "type": "rectangle",
+          "width": "64px",
+          "height": "64px",
+          "background": "linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)",
+          "borderRadius": "16px",
+          "content": "🎮",
+          "fontSize": "32px",
+          "color": "#ffffff",
+          "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+        },
+        "title": {
+          "type": "text",
+          "content": "Interactive Games",
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "color": "#ffffff",
+          "marginTop": "16px"
+        },
+        "description": {
+          "type": "text",
+          "content": "Learn through engaging mini-games that simulate real-world cybersecurity scenarios",
+          "fontSize": "16px",
+          "color": "#d1d5db",
+          "lineHeight": "1.6",
+          "marginTop": "12px"
+        }
+      }
+    },
+    "challengeCard": {
+      "name": "Challenge Card",
+      "description": "Interactive challenge card with difficulty and scenario",
+      "dimensions": {
+        "width": "400px",
+      },
+      "background": "rgba(30, 41, 59, 0.5)",
+      "border": "1px solid rgba(71, 85, 105, 0.3)",
+      "borderRadius": "16px",
+      "padding": "24px",
+      "hover": {
+        "background": "rgba(6, 182, 212, 0.1)",
+        "border": "2px solid rgba(6, 182, 212, 0.5)"
+      },
+      "elements": {
+        "header": {
+          "type": "group",
+          "layout": "horizontal",
+          "justifyContent": "space-between",
+          "elements": {
+            "icon": {
+              "type": "rectangle",
+              "width": "48px",
+              "height": "48px",
+              "background": "linear-gradient(135deg, #ef4444 0%, #f97316 100%)",
+              "borderRadius": "12px",
+              "content": "🎣",
+              "fontSize": "24px"
+            },
+            "title": {
+              "type": "text",
+              "content": "Phishing Detective",
+              "fontSize": "20px",
+              "fontWeight": "700",
+              "color": "#ffffff"
+            },
+            "difficulty": {
+              "type": "badge",
+              "content": "Beginner",
+              "background": "rgba(34, 197, 94, 0.2)",
+              "color": "#22c55e",
+              "padding": "4px 8px",
+              "borderRadius": "12px",
+              "fontSize": "12px",
+              "fontWeight": "500"
+            }
+          }
+        },
+        "description": {
+          "type": "text",
+          "content": "Identify phishing emails and learn to spot red flags in suspicious messages",
+          "fontSize": "14px",
+          "color": "#9ca3af",
+          "marginTop": "12px"
+        },
+        "scenario": {
+          "type": "group",
+          "background": "rgba(15, 23, 42, 0.5)",
+          "border": "1px solid rgba(71, 85, 105, 0.3)",
+          "borderRadius": "8px",
+          "padding": "16px",
+          "marginTop": "16px",
+          "elements": {
+            "title": {
+              "type": "text",
+              "content": "Scenario:",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "color": "#ffffff",
+              "marginBottom": "8px"
+            },
+            "content": {
+              "type": "text",
+              "content": "You receive an email claiming to be from your bank asking for urgent password verification. What do you do?",
+              "fontSize": "14px",
+              "color": "#d1d5db",
+              "lineHeight": "1.5"
+            }
+          }
+        },
+        "options": {
+          "type": "group",
+          "marginTop": "16px",
+          "elements": [
+            {
+              "type": "button",
+              "background": "rgba(30, 41, 59, 0.5)",
+              "border": "2px solid rgba(71, 85, 105, 0.3)",
+              "color": "#d1d5db",
+              "padding": "12px 16px",
+              "borderRadius": "8px",
+              "textAlign": "left",
+              "content": "Click the link and enter your password"
+            },
+            {
+              "type": "button",
+              "background": "rgba(34, 197, 94, 0.2)",
+              "border": "2px solid #22c55e",
+              "color": "#22c55e",
+              "padding": "12px 16px",
+              "borderRadius": "8px",
+              "textAlign": "left",
+              "content": "Forward the email to your IT department"
+            }
+          ]
+        }
+      }
+    },
+    "educationModule": {
+      "name": "Education Module",
+      "description": "Learning module card with lessons and progress",
+      "dimensions": {
+        "width": "100%",
+        "height": "auto"
+      },
+      "background": "rgba(30, 41, 59, 0.5)",
+      "border": "1px solid rgba(71, 85, 105, 0.3)",
+      "borderRadius": "16px",
+      "padding": "32px",
+      "elements": {
+        "header": {
+          "type": "group",
+          "layout": "horizontal",
+          "gap": "16px",
+          "elements": {
+            "icon": {
+              "type": "rectangle",
+              "width": "64px",
+              "height": "64px",
+              "background": "linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%)",
+              "borderRadius": "16px",
+              "content": "🏗️",
+              "fontSize": "32px"
+            },
+            "title": {
+              "type": "text",
+              "content": "Foundations of Cybersecurity",
+              "fontSize": "24px",
+              "fontWeight": "700",
+              "color": "#ffffff"
+            },
+            "meta": {
+              "type": "group",
+              "layout": "horizontal",
+              "gap": "16px",
+              "elements": [
+                {
+                  "type": "badge",
+                  "content": "Beginner",
+                  "background": "rgba(34, 197, 94, 0.2)",
+                  "color": "#22c55e",
+                  "padding": "4px 12px",
+                  "borderRadius": "16px"
+                },
+                {
+                  "type": "text",
+                  "content": "⏱️ 2 hours",
+                  "fontSize": "14px",
+                  "color": "#9ca3af"
+                },
+                {
+                  "type": "text",
+                  "content": "📚 8 lessons",
+                  "fontSize": "14px",
+                  "color": "#9ca3af"
+                }
+              ]
+            }
+          }
+        },
+        "description": {
+          "type": "text",
+          "content": "Learn the fundamental concepts and principles that form the backbone of cybersecurity",
+          "fontSize": "16px",
+          "color": "#d1d5db",
+          "marginTop": "16px"
+        },
+        "lessons": {
+          "type": "group",
+          "marginTop": "24px",
+          "elements": [
+            {
+              "type": "lessonItem",
+              "title": "What is Cybersecurity?",
+              "duration": "15 min",
+              "type": "Video + Quiz",
+              "completed": false,
+              "description": "Introduction to cybersecurity concepts and why it matters"
+            }
+          ]
+        }
+      }
+    },
+    "statCard": {
+      "name": "Stat Card",
+      "description": "Statistics display card with icon and value",
+      "dimensions": {
+        "width": "250px",
+        "height": "200px"
+      },
+      "background": "rgba(30, 41, 59, 0.5)",
+      "border": "1px solid rgba(71, 85, 105, 0.3)",
+      "borderRadius": "16px",
+      "padding": "32px",
+      "textAlign": "center",
+      "hover": {
+        "border": "1px solid rgba(6, 182, 212, 0.3)",
+        "boxShadow": "0 0 20px rgba(6, 182, 212, 0.2)"
+      },
+      "elements": {
+        "icon": {
+          "type": "rectangle",
+          "width": "64px",
+          "height": "64px",
+          "background": "linear-gradient(135deg, #ef4444 0%, #f97316 100%)",
+          "borderRadius": "16px",
+          "content": "💰",
+          "fontSize": "32px",
+          "margin": "0 auto 16px"
+        },
+        "value": {
+          "type": "text",
+          "content": "$10.5T",
+          "fontSize": "48px",
+          "fontWeight": "700",
+          "color": "#ffffff",
+          "marginBottom": "8px"
+        },
+        "label": {
+          "type": "text",
+          "content": "Global Cybercrime Costs by 2025",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "#ffffff",
+          "marginBottom": "8px"
+        },
+        "description": {
+          "type": "text",
+          "content": "Projected annual cost of cybercrime worldwide",
+          "fontSize": "14px",
+          "color": "#9ca3af",
+          "lineHeight": "1.4"
+        },
+        "trend": {
+          "type": "badge",
+          "content": "↗️ +15%",
+          "background": "rgba(239, 68, 68, 0.2)",
+          "color": "#f87171",
+          "padding": "4px 8px",
+          "borderRadius": "12px",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "marginTop": "12px"
+        }
+      }
+    }
+  },
+  "layouts": {
+    "desktop": {
+      "maxWidth": "1440px",
+      "margin": "0 auto",
+      "padding": "0 24px"
+    },
+    "tablet": {
+      "maxWidth": "768px",
+      "margin": "0 auto",
+      "padding": "0 16px"
+    },
+    "mobile": {
+      "maxWidth": "375px",
+      "margin": "0 auto",
+      "padding": "0 16px"
+    }
+  },
+  "spacing": {
+    "section": "96px 0",
+    "card": "32px",
+    "button": "12px 24px",
+    "input": "12px 16px"
+  }
+}

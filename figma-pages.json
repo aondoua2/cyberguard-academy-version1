@@ -1,0 +1,705 @@
+{
+  "pages": {
+    "landing": {
+      "name": "Landing Page",
+      "description": "Main landing page with hero section and navigation",
+      "layout": {
+        "width": 1440,
+        "height": 1024,
+        "background": "#FFFFFF"
+      },
+      "sections": {
+        "navigation": {
+          "name": "Navigation Bar",
+          "position": { "x": 0, "y": 0, "width": 1440, "height": 80 },
+          "background": "#FFFFFF",
+          "borderBottom": "1px solid #E5E7EB",
+          "elements": {
+            "logo": {
+              "text": "Class Connect",
+              "fontSize": "24px",
+              "fontWeight": "700",
+              "color": "#3B82F6",
+              "position": { "x": 24, "y": 28 }
+            },
+            "navItems": {
+              "items": [
+                { "text": "Home", "color": "#374151", "position": { "x": 200, "y": 28 } },
+                { "text": "Groups", "color": "#374151", "position": { "x": 280, "y": 28 } },
+                { "text": "Schedules", "color": "#374151", "position": { "x": 380, "y": 28 } }
+              ]
+            },
+            "profileIcon": {
+              "type": "icon",
+              "name": "Profile Icon",
+              "position": { "x": 1200, "y": 28 },
+              "size": 24
+            },
+            "findGroupButton": {
+              "text": "Find a Group",
+              "type": "button-primary",
+              "position": { "x": 1280, "y": 20 },
+              "width": 140,
+              "height": 40
+            },
+            "themeToggle": {
+              "type": "icon",
+              "name": "Theme Toggle Icon",
+              "position": { "x": 1100, "y": 28 },
+              "size": 24
+            }
+          }
+        },
+        "hero": {
+          "name": "Hero Section",
+          "position": { "x": 0, "y": 80, "width": 1440, "height": 600 },
+          "background": "linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%)",
+          "elements": {
+            "title": {
+              "text": "Connect with Study Partners",
+              "fontSize": "48px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 120, "y": 200 },
+              "textAlign": "center",
+              "maxWidth": 800
+            },
+            "subtitle": {
+              "text": "Find classmates, match study goals, and create study groups that help you succeed",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "color": "#374151",
+              "position": { "x": 120, "y": 280 },
+              "textAlign": "center",
+              "maxWidth": 800
+            },
+            "ctaButton": {
+              "text": "Get Started",
+              "type": "button-primary",
+              "position": { "x": 120, "y": 380 },
+              "width": 200,
+              "height": 56,
+              "fontSize": "18px"
+            },
+            "heroImage": {
+              "type": "placeholder",
+              "description": "Students studying together illustration",
+              "position": { "x": 800, "y": 150 },
+              "width": 500,
+              "height": 400 },
+              "background": "#F3F4F6",
+              "borderRadius": "16px"
+            }
+          }
+        },
+        "features": {
+          "name": "Features Section",
+          "position": { "x": 0, "y": 680, "width": 1440, "height": 344 },
+          "background": "#FFFFFF",
+          "elements": {
+            "title": {
+              "text": "How It Works",
+              "fontSize": "36px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 0, "y": 40 },
+              "textAlign": "center",
+              "width": 1440
+            },
+            "featureCards": [
+              {
+                "title": "Upload Your Schedule",
+                "description": "Take a photo or upload your class schedule to automatically extract class information",
+                "icon": "Upload Icon",
+                "position": { "x": 80, "y": 120 },
+                "width": 320,
+                "height": 200 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "title": "Match with Classmates",
+                "description": "Find students in your classes with similar study goals and availability",
+                "icon": "Group Icon",
+                "position": { "x": 480, "y": 120 },
+                "width": 320,
+                "height": 200 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "title": "Create Study Groups",
+                "description": "Organize study sessions, share resources, and track your progress together",
+                "icon": "Calendar Icon",
+                "position": { "x": 880, "y": 120 },
+                "width": 320,
+                "height": 200 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "getStarted": {
+      "name": "Get Started Flow",
+      "description": "3-step onboarding process",
+      "layout": {
+        "width": 1440,
+        "height": 1024,
+        "background": "#F9FAFB"
+      },
+      "sections": {
+        "navigation": {
+          "name": "Navigation Bar",
+          "position": { "x": 0, "y": 0, "width": 1440, "height": 80 },
+          "background": "#FFFFFF",
+          "borderBottom": "1px solid #E5E7EB"
+        },
+        "progress": {
+          "name": "Progress Indicator",
+          "position": { "x": 0, "y": 80, "width": 1440, "height": 60 },
+          "background": "#FFFFFF",
+          "elements": {
+            "steps": [
+              {
+                "number": 1,
+                "title": "Upload Schedule",
+                "status": "active",
+                "position": { "x": 200, "y": 20 }
+              },
+              {
+                "number": 2,
+                "title": "Study Goals",
+                "status": "pending",
+                "position": { "x": 500, "y": 20 }
+              },
+              {
+                "number": 3,
+                "title": "Availability",
+                "status": "pending",
+                "position": { "x": 800, "y": 20 }
+              }
+            ]
+          }
+        },
+        "step1": {
+          "name": "Step 1: Upload Schedule",
+          "position": { "x": 0, "y": 140, "width": 1440, "height": 884 },
+          "background": "#F9FAFB",
+          "elements": {
+            "title": {
+              "text": "Upload Your Class Schedule",
+              "fontSize": "32px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 0, "y": 60 },
+              "textAlign": "center",
+              "width": 1440
+            },
+            "subtitle": {
+              "text": "Take a photo or upload an image of your schedule to automatically extract class information",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "color": "#6B7280",
+              "position": { "x": 0, "y": 100 },
+              "textAlign": "center",
+              "width": 1440
+            },
+            "uploadArea": {
+              "position": { "x": 420, "y": 200 },
+              "width": 600,
+              "height": 300 },
+              "background": "#FFFFFF",
+              "border": "2px dashed #3B82F6",
+              "borderRadius": "12px",
+              "elements": {
+                "cameraIcon": {
+                  "type": "icon",
+                  "name": "Camera Icon",
+                  "position": { "x": 280, "y": 100 },
+                  "size": 48
+                },
+                "uploadText": {
+                  "text": "Take a photo or upload your schedule",
+                  "fontSize": "18px",
+                  "fontWeight": "600",
+                  "color": "#3B82F6",
+                  "position": { "x": 200, "y": 180 }
+                },
+                "uploadButton": {
+                  "text": "Choose File",
+                  "type": "button-secondary",
+                  "position": { "x": 250, "y": 220 },
+                  "width": 120,
+                  "height": 40
+                }
+              }
+            },
+            "continueButton": {
+              "text": "Continue",
+              "type": "button-primary",
+              "position": { "x": 620, "y": 600 },
+              "width": 200,
+              "height": 56
+            }
+          }
+        },
+        "step2": {
+          "name": "Step 2: Study Goals",
+          "position": { "x": 0, "y": 140, "width": 1440, "height": 884 },
+          "background": "#F9FAFB",
+          "elements": {
+            "title": {
+              "text": "Tell Us About Your Study Goals",
+              "fontSize": "32px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 0, "y": 60 },
+              "textAlign": "center",
+              "width": 1440
+            },
+            "questions": [
+              {
+                "question": "What are your study group goals?",
+                "type": "dropdown",
+                "options": [
+                  "Get a good grade",
+                  "Find social connections",
+                  "Learn the material better",
+                  "Have resources to ask questions",
+                  "Get info from missed class lectures",
+                  "Test prep",
+                  "Other"
+                ],
+                "position": { "x": 320, "y": 200 },
+                "width": 800,
+                "height": 60
+              },
+              {
+                "question": "What is your target grade in the class?",
+                "type": "dropdown",
+                "options": [
+                  "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "Other"
+                ],
+                "position": { "x": 320, "y": 320 },
+                "width": 800,
+                "height": 60
+              },
+              {
+                "question": "What is your average grade in similar classes?",
+                "type": "dropdown",
+                "options": [
+                  "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "Other"
+                ],
+                "position": { "x": 320, "y": 440 },
+                "width": 800,
+                "height": 60
+              }
+            ],
+            "continueButton": {
+              "text": "Continue",
+              "type": "button-primary",
+              "position": { "x": 620, "y": 600 },
+              "width": 200,
+              "height": 56
+            }
+          }
+        },
+        "step3": {
+          "name": "Step 3: Availability",
+          "position": { "x": 0, "y": 140, "width": 1440, "height": 884 },
+          "background": "#F9FAFB",
+          "elements": {
+            "title": {
+              "text": "Set Your Study Availability",
+              "fontSize": "32px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 0, "y": 60 },
+              "textAlign": "center",
+              "width": 1440
+            },
+            "subtitle": {
+              "text": "Upload your calendar, sync with Google/Outlook, or manually select your available study times",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "color": "#6B7280",
+              "position": { "x": 0, "y": 100 },
+              "textAlign": "center",
+              "width": 1440
+            },
+            "options": [
+              {
+                "title": "Upload Calendar Image",
+                "icon": "Upload Icon",
+                "position": { "x": 200, "y": 200 },
+                "width": 300,
+                "height": 150 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "title": "Sync with Google Calendar",
+                "icon": "Calendar Icon",
+                "position": { "x": 570, "y": 200 },
+                "width": 300,
+                "height": 150 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "title": "Manual Entry",
+                "icon": "Schedule Icon",
+                "position": { "x": 940, "y": 200 },
+                "width": 300,
+                "height": 150 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)"
+              }
+            ],
+            "calendar": {
+              "name": "Calendar View",
+              "position": { "x": 320, "y": 400 },
+              "width": 800,
+              "height": 300 },
+              "background": "#FFFFFF",
+              "borderRadius": "12px",
+              "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)"
+            },
+            "finishButton": {
+              "text": "Finish Setup",
+              "type": "button-primary",
+              "position": { "x": 620, "y": 750 },
+              "width": 200,
+              "height": 56
+            }
+          }
+        }
+      }
+    },
+    "matching": {
+      "name": "Matching Page",
+      "description": "Student matching interface with best and possible matches",
+      "layout": {
+        "width": 1440,
+        "height": 1024,
+        "background": "#F9FAFB"
+      },
+      "sections": {
+        "navigation": {
+          "name": "Navigation Bar",
+          "position": { "x": 0, "y": 0, "width": 1440, "height": 80 },
+          "background": "#FFFFFF",
+          "borderBottom": "1px solid #E5E7EB"
+        },
+        "header": {
+          "name": "Page Header",
+          "position": { "x": 0, "y": 80, "width": 1440, "height": 120 },
+          "background": "#FFFFFF",
+          "elements": {
+            "title": {
+              "text": "Find Your Study Partners",
+              "fontSize": "32px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 80, "y": 40 }
+            },
+            "subtitle": {
+              "text": "Connect with classmates who share your study goals and availability",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "color": "#6B7280",
+              "position": { "x": 80, "y": 70 }
+            }
+          }
+        },
+        "bestMatches": {
+          "name": "Best Matches Section",
+          "position": { "x": 0, "y": 200, "width": 1440, "height": 300 },
+          "background": "#F9FAFB",
+          "elements": {
+            "title": {
+              "text": "Best Matches",
+              "fontSize": "24px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 80, "y": 20 }
+            },
+            "subtitle": {
+              "text": "Students with matching class, goals, target grade, and availability",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "color": "#6B7280",
+              "position": { "x": 80, "y": 50 }
+            },
+            "matchCards": [
+              {
+                "name": "Sarah Johnson",
+                "class": "CS 101 - Introduction to Programming",
+                "goals": "Get a good grade, Test prep",
+                "targetGrade": "A",
+                "availability": "Mon 2-4pm, Wed 3-5pm",
+                "position": { "x": 80, "y": 100 },
+                "width": 400,
+                "height": 160 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+                "border": "2px solid #10B981"
+              },
+              {
+                "name": "Mike Chen",
+                "class": "CS 101 - Introduction to Programming",
+                "goals": "Learn the material better",
+                "targetGrade": "B+",
+                "availability": "Tue 1-3pm, Thu 2-4pm",
+                "position": { "x": 520, "y": 100 },
+                "width": 400,
+                "height": 160 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+                "border": "2px solid #10B981"
+              },
+              {
+                "name": "Emily Davis",
+                "class": "CS 101 - Introduction to Programming",
+                "goals": "Find social connections",
+                "targetGrade": "A-",
+                "availability": "Mon 3-5pm, Fri 1-3pm",
+                "position": { "x": 960, "y": 100 },
+                "width": 400,
+                "height": 160 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+                "border": "2px solid #10B981"
+              }
+            ]
+          }
+        },
+        "possibleMatches": {
+          "name": "Possible Matches Section",
+          "position": { "x": 0, "y": 500, "width": 1440, "height": 300 },
+          "background": "#F9FAFB",
+          "elements": {
+            "title": {
+              "text": "Possible Matches",
+              "fontSize": "24px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 80, "y": 20 }
+            },
+            "subtitle": {
+              "text": "Students with matching class and availability, plus 2 other criteria",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "color": "#6B7280",
+              "position": { "x": 80, "y": 50 }
+            },
+            "matchCards": [
+              {
+                "name": "Alex Rodriguez",
+                "class": "CS 101 - Introduction to Programming",
+                "goals": "Get a good grade",
+                "targetGrade": "B",
+                "availability": "Wed 2-4pm, Fri 3-5pm",
+                "position": { "x": 80, "y": 100 },
+                "width": 400,
+                "height": 160 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)",
+                "border": "1px solid #E5E7EB"
+              },
+              {
+                "name": "Jessica Lee",
+                "class": "CS 101 - Introduction to Programming",
+                "goals": "Test prep, Learn the material better",
+                "targetGrade": "A-",
+                "availability": "Tue 2-4pm, Thu 1-3pm",
+                "position": { "x": 520, "y": 100 },
+                "width": 400,
+                "height": 160 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)",
+                "border": "1px solid #E5E7EB"
+              },
+              {
+                "name": "David Kim",
+                "class": "CS 101 - Introduction to Programming",
+                "goals": "Have resources to ask questions",
+                "targetGrade": "B+",
+                "availability": "Mon 1-3pm, Wed 3-5pm",
+                "position": { "x": 960, "y": 100 },
+                "width": 400,
+                "height": 160 },
+                "background": "#FFFFFF",
+                "borderRadius": "12px",
+                "boxShadow": "0 2px 4px rgba(0, 0, 0, 0.1)",
+                "border": "1px solid #E5E7EB"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "createGroup": {
+      "name": "Create Study Group Page",
+      "description": "Study group creation and management interface",
+      "layout": {
+        "width": 1440,
+        "height": 1024,
+        "background": "#F9FAFB"
+      },
+      "sections": {
+        "navigation": {
+          "name": "Navigation Bar",
+          "position": { "x": 0, "y": 0, "width": 1440, "height": 80 },
+          "background": "#FFFFFF",
+          "borderBottom": "1px solid #E5E7EB"
+        },
+        "header": {
+          "name": "Page Header",
+          "position": { "x": 0, "y": 80, "width": 1440, "height": 120 },
+          "background": "#FFFFFF",
+          "elements": {
+            "title": {
+              "text": "Create Study Group",
+              "fontSize": "32px",
+              "fontWeight": "700",
+              "color": "#1E3A8A",
+              "position": { "x": 80, "y": 40 }
+            },
+            "subtitle": {
+              "text": "Set up your study group and invite members",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "color": "#6B7280",
+              "position": { "x": 80, "y": 70 }
+            }
+          }
+        },
+        "form": {
+          "name": "Group Creation Form",
+          "position": { "x": 80, "y": 200, "width": 1280, "height": 600 },
+          "background": "#FFFFFF",
+          "borderRadius": "12px",
+          "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+          "elements": {
+            "groupName": {
+              "label": "Group Name",
+              "type": "input-text",
+              "placeholder": "Enter group name (e.g., CS 101 Study Group)",
+              "position": { "x": 40, "y": 40 },
+              "width": 600,
+              "height": 60
+            },
+            "classSelection": {
+              "label": "Class",
+              "type": "dropdown",
+              "options": ["CS 101 - Introduction to Programming", "MATH 201 - Calculus I", "ENG 101 - Composition"],
+              "position": { "x": 40, "y": 140 },
+              "width": 600,
+              "height": 60
+            },
+            "objective": {
+              "label": "Group Objective",
+              "type": "dropdown",
+              "options": ["Get a good grade", "Test prep", "Learn the material better", "Find study partners"],
+              "position": { "x": 40, "y": 240 },
+              "width": 600,
+              "height": 60
+            },
+            "members": {
+              "label": "Add Members",
+              "type": "member-selection",
+              "position": { "x": 40, "y": 340 },
+              "width": 1200,
+              "height": 200 },
+              "background": "#F9FAFB",
+              "borderRadius": "8px",
+              "elements": {
+                "searchInput": {
+                  "placeholder": "Search for students to add...",
+                  "position": { "x": 20, "y": 20 },
+                  "width": 400,
+                  "height": 40
+                },
+                "memberList": {
+                  "position": { "x": 20, "y": 80 },
+                  "width": 1160,
+                  "height": 100
+                }
+              }
+            },
+            "schedule": {
+              "label": "Study Schedule",
+              "type": "schedule-builder",
+              "position": { "x": 40, "y": 560 },
+              "width": 1200,
+              "height": 200 },
+              "background": "#F9FAFB",
+              "borderRadius": "8px"
+            },
+            "createButton": {
+              "text": "Create Group",
+              "type": "button-primary",
+              "position": { "x": 1000, "y": 800 },
+              "width": 200,
+              "height": 56
+            }
+          }
+        }
+      }
+    },
+    "footer": {
+      "name": "Footer",
+      "description": "Site footer with privacy info and theme toggle",
+      "layout": {
+        "width": 1440,
+        "height": 200,
+        "background": "#1F2937"
+      },
+      "elements": {
+        "links": {
+          "privacy": {
+            "text": "Privacy Policy",
+            "color": "#9CA3AF",
+            "position": { "x": 80, "y": 40 }
+          },
+          "terms": {
+            "text": "Terms of Service",
+            "color": "#9CA3AF",
+            "position": { "x": 200, "y": 40 }
+          },
+          "contact": {
+            "text": "Contact Us",
+            "color": "#9CA3AF",
+            "position": { "x": 320, "y": 40 }
+          }
+        },
+        "themeToggle": {
+          "text": "Theme: Blue",
+          "color": "#9CA3AF",
+          "position": { "x": 1200, "y": 40 }
+        },
+        "copyright": {
+          "text": "© 2024 Class Connect. All rights reserved.",
+          "color": "#6B7280",
+          "position": { "x": 80, "y": 120 }
+        }
+      }
+    }
+  }
+}
+

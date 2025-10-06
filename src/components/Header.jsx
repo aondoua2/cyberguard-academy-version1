@@ -1,154 +1,89 @@
 import React, { useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
-import { User, LogOut, Menu, X } from 'lucide-react'
 
-const Header = ({ user, onLogout }) => {
+const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
-  const [isUserMenuOpen, setIsUserMenuOpen] = useState(false)
-  const navigate = useNavigate()
-
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen)
-  }
-
-  const toggleUserMenu = () => {
-    setIsUserMenuOpen(!isUserMenuOpen)
-  }
-
-  const handleLogout = () => {
-    onLogout()
-    setIsUserMenuOpen(false)
-    navigate('/')
-  }
 
   return (
-    <header className="fixed w-full top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/5">
+    <header className="relative z-50 bg-black/20 backdrop-blur-md border-b border-cyan-500/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center py-3">
+        <div className="flex justify-between items-center py-6">
           {/* Logo */}
-          <Link to="/" className="flex-shrink-0 flex items-center">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-purple-700 ring-4 ring-blue-500/20 flex items-center justify-center mr-2">
-              <span className="text-white font-bold">C</span>
+          <div className="flex items-center space-x-3">
+            <div className="relative">
+              <div className="w-12 h-12 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-lg flex items-center justify-center shadow-lg shadow-cyan-500/25">
+                <span className="text-2xl font-bold text-white">🛡️</span>
+              </div>
+              <div className="absolute -top-1 -right-1 w-4 h-4 bg-green-400 rounded-full animate-pulse"></div>
             </div>
-            <span className="text-xl font-semibold text-white">Class Connect</span>
-          </Link>
+            <div>
+                  <h1 className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
+                    CyberGuard Academy
+                  </h1>
+                  <p className="text-xs text-cyan-300">Learn. Protect. Defend.</p>
+            </div>
+          </div>
 
-          {/* Desktop Navigation */}
+          {/* Navigation */}
           <nav className="hidden md:flex space-x-8">
-            <Link to="/" className="text-gray-200 hover:text-white transition-colors">Home</Link>
-            {user && (
-              <>
-                <Link to="/matching" className="text-gray-200 hover:text-white transition-colors">Find Matches</Link>
-                <Link to="/study-groups" className="text-gray-200 hover:text-white transition-colors">Study Groups</Link>
-              </>
-            )}
+            <a href="#features" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+              Features
+            </a>
+            <a href="#challenges" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+              Challenges
+            </a>
+            <a href="#education" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+              Education
+            </a>
+            <a href="#stats" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+              Impact
+            </a>
           </nav>
 
-          {/* User Actions */}
+          {/* CTA Buttons */}
           <div className="hidden md:flex items-center space-x-4">
-            {user ? (
-              <div className="relative">
-                <button
-                  onClick={toggleUserMenu}
-                  className="flex items-center space-x-2 text-gray-200 hover:text-white transition-colors"
-                >
-                  <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-purple-700 flex items-center justify-center">
-                    <User className="w-4 h-4 text-white" />
-                  </div>
-                  <span>{user.name}</span>
-                </button>
-                
-                {isUserMenuOpen && (
-                  <div className="absolute right-0 mt-2 w-48 bg-white/10 backdrop-blur-md rounded-xl border border-white/20 py-2">
-                    <Link
-                      to="/onboarding"
-                      className="block px-4 py-2 text-gray-200 hover:text-white hover:bg-white/10"
-                      onClick={() => setIsUserMenuOpen(false)}
-                    >
-                      Profile Setup
-                    </Link>
-                    <Link
-                      to="/matching"
-                      className="block px-4 py-2 text-gray-200 hover:text-white hover:bg-white/10"
-                      onClick={() => setIsUserMenuOpen(false)}
-                    >
-                      Find Matches
-                    </Link>
-                    <Link
-                      to="/study-groups"
-                      className="block px-4 py-2 text-gray-200 hover:text-white hover:bg-white/10"
-                      onClick={() => setIsUserMenuOpen(false)}
-                    >
-                      Study Groups
-                    </Link>
-                    <button
-                      onClick={handleLogout}
-                      className="block w-full text-left px-4 py-2 text-gray-200 hover:text-white hover:bg-white/10"
-                    >
-                      <LogOut className="w-4 h-4 inline mr-2" />
-                      Logout
-                    </button>
-                  </div>
-                )}
-              </div>
-            ) : (
-              <div className="flex space-x-3">
-                <Link to="/login" className="text-gray-200 hover:text-white transition-colors">
-                  Login
-                </Link>
-                <Link to="/signup" className="bg-gradient-to-r from-blue-500 to-purple-700 text-white px-4 py-2 rounded-lg hover:from-blue-600 hover:to-purple-800 transition-all">
-                  Sign Up
-                </Link>
-              </div>
-            )}
+            <button className="px-6 py-2 text-cyan-400 border border-cyan-400 rounded-lg hover:bg-cyan-400/10 transition-all duration-200 font-medium">
+              Sign In
+            </button>
+            <button className="px-6 py-2 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-lg hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 font-medium shadow-lg shadow-cyan-500/25">
+              Get Started
+            </button>
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
-            <button
-              onClick={toggleMenu}
-              className="text-gray-200 hover:text-white focus:outline-none"
-            >
-              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-            </button>
-          </div>
+          <button
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="md:hidden p-2 text-gray-300 hover:text-cyan-400 transition-colors duration-200"
+          >
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
         </div>
 
-        {/* Mobile Navigation */}
+        {/* Mobile menu */}
         {isMenuOpen && (
-          <div className="md:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white/10 rounded-xl border border-white/10">
-              <Link to="/" className="block px-3 py-2 text-gray-100 hover:text-white" onClick={() => setIsMenuOpen(false)}>
-                Home
-              </Link>
-              {user ? (
-                <>
-                  <Link to="/matching" className="block px-3 py-2 text-gray-100 hover:text-white" onClick={() => setIsMenuOpen(false)}>
-                    Find Matches
-                  </Link>
-                  <Link to="/study-groups" className="block px-3 py-2 text-gray-100 hover:text-white" onClick={() => setIsMenuOpen(false)}>
-                    Study Groups
-                  </Link>
-                  <Link to="/onboarding" className="block px-3 py-2 text-gray-100 hover:text-white" onClick={() => setIsMenuOpen(false)}>
-                    Profile Setup
-                  </Link>
-                  <button
-                    onClick={handleLogout}
-                    className="block w-full text-left px-3 py-2 text-gray-100 hover:text-white"
-                  >
-                    Logout
-                  </button>
-                </>
-              ) : (
-                <>
-                  <Link to="/login" className="block px-3 py-2 text-gray-100 hover:text-white" onClick={() => setIsMenuOpen(false)}>
-                    Login
-                  </Link>
-                  <Link to="/signup" className="block px-3 py-2 text-gray-100 hover:text-white" onClick={() => setIsMenuOpen(false)}>
-                    Sign Up
-                  </Link>
-                </>
-              )}
+          <div className="md:hidden py-4 border-t border-cyan-500/20">
+            <div className="flex flex-col space-y-4">
+              <a href="#features" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+                Features
+              </a>
+              <a href="#challenges" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+                Challenges
+              </a>
+              <a href="#education" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+                Education
+              </a>
+              <a href="#stats" className="text-gray-300 hover:text-cyan-400 transition-colors duration-200 font-medium">
+                Impact
+              </a>
+              <div className="flex flex-col space-y-2 pt-4 border-t border-cyan-500/20">
+                <button className="px-6 py-2 text-cyan-400 border border-cyan-400 rounded-lg hover:bg-cyan-400/10 transition-all duration-200 font-medium text-left">
+                  Sign In
+                </button>
+                <button className="px-6 py-2 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-lg hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 font-medium text-left">
+                  Get Started
+                </button>
+              </div>
             </div>
           </div>
         )}
